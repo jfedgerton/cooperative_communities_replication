@@ -1,0 +1,6 @@
+data/
+edgerton_2023_local_data/
+model_output/
+*.zip
+.Rhistory
+.RData
